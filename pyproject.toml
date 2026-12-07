@@ -4,7 +4,7 @@ version = "0.2.0"
 description = "Auditable after-sales operations with bounded AI collaboration"
 requires-python = ">=3.12,<3.14"
 dependencies = [
-  "fastapi==0.165.0",
+  "fastapi==0.165.1",
   "uvicorn==0.54.0",
   "pydantic-settings==2.16.3",
   "sqlalchemy==2.1.9",
